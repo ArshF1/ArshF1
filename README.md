@@ -2,28 +2,30 @@
 
 <img align="right" width="260" src="https://www.sarvika.com/wp-content/uploads/2021/03/Backend-Developer-Python-GIF-Dribble.gif"/>
 
-### 🚀 Data Explorer | ML Learner | Python Enthusiast
+### 🚀 Developer | Agent Builder | Professional Overengineer
 
-🌱 Currently learning **Python**, **Linux**, **MySQL**
-🔭 Working on **Machine Learning projects & data experiments**
-🧠 Exploring **feature engineering, model interpretability & deployment basics**
-⚡ Fun fact: *I am funny 😁 (and curious about everything data!)*
+- 🔭 Currently building my own version of a **Code Mode Agent**
+- 🌱 Exploring **Sandboxing, Scalable Architecture & Distributed Caching**
+- 🧠 Interested in how systems work, scale, and eventually break
+- ⚡ Fun fact: I solve problems and occasionally create new ones in the process.
 
 ---
 
-# 📊 About Me
+# 👨‍💻 About Me
 
-I'm a student passionate about turning **data into meaningful stories and insights**.
+I'm a student and developer who enjoys understanding what happens behind the abstractions everyone else happily uses.
 
-I enjoy experimenting with datasets, building ML pipelines, and improving models step-by-step through structured experimentation.
+Previously exploring Machine Learning and data engineering. Currently going down the rabbit hole of agentic systems, sandboxed execution environments, and distributed architecture.
 
-💡 What excites me most:
+Because apparently, building something that simply works wasn't complicated enough.
 
-* Solving Kaggle-style ML problems
-* Feature engineering tricks
-* Building baseline → optimized pipelines
-* Learning reproducible workflows
-* Understanding *why* models behave the way they do
+**Things that keep me curious:**
+
+- AI agents and programmatic tool execution
+- Sandboxing and isolated execution environments
+- Scalable backend architecture
+- Distributed systems and caching
+- Making systems reliable enough to survive my own code
 
 ---
 
@@ -36,42 +38,52 @@ I enjoy experimenting with datasets, building ML pipelines, and improving models
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45"/>
 </p>
 
----
-
-# 📈 Currently Expanding Into
-
-* Model optimization
-* Data preprocessing pipelines
-* Experiment tracking
-* ML deployment fundamentals
+*The tools are rarely the problem. The person using them, however...*
 
 ---
 
-# 📂 Featured Project
+# 🧪 Currently Building
 
-## 🚗 Mercedes-Benz Greener Manufacturing
+### 🤖 My Own Code Mode Agent
 
-Machine Learning experiments focused on:
+Exploring how AI agents can write and execute code to interact with tools and solve complex tasks inside controlled environments.
 
-* Exploratory Data Analysis (EDA)
-* Feature engineering
-* Baseline modeling
-* Performance optimization
+Currently experimenting with:
 
-More structured ML experiments coming soon 🚀
+- Programmatic tool orchestration
+- Sandboxed code execution
+- Agent execution workflows
+- Context and state management
+- Resource isolation
+- Security and execution boundaries
+
+Because giving an LLM the ability to execute arbitrary code without restrictions sounds like a perfectly reasonable disaster.
 
 ---
 
-# 📚 Learning Roadmap (2025 Focus)
+# 📚 Current Learning Focus
 
-Currently strengthening:
+| Topic | Why I'm learning it |
+|---|---|
+| 🔐 Sandboxing | Trust issues, but make them architectural. |
+| 🏗️ Scalable Architecture | Preparing for the millions of users I don't have yet. |
+| ⚡ Distributed Caching | Because apparently querying the database every time is a crime. |
+| 🌐 Distributed Systems | Turning one problem into several geographically distributed problems. |
+| 🤖 Agent Architecture | Automating tasks so I can spend more time debugging the automation. |
+| 🛡️ System Reliability | Everything works until someone actually uses it. |
+| 📡 Backend Infrastructure | Making the invisible parts unnecessarily interesting. |
 
-✔ Feature Engineering
-✔ Model Interpretability
-✔ SQL for Data Analysis
-✔ Linux for Developers
-✔ ML Pipelines & Experiment Tracking
-✔ Deployment Basics (next step: APIs + Docker)
+---
+
+# 📈 Engineering Philosophy
+
+- Make it work.
+- Make it reliable.
+- Make it scalable.
+- Discover that the original assumptions were wrong.
+- Repeat.
+
+> "It works on my machine" is not a deployment strategy. Apparently.
 
 ---
 
@@ -95,36 +107,40 @@ Currently strengthening:
 
 </p>
 
----
-
-# 🧪 What I'm Currently Working On
-
-* Machine Learning experiments
-* Feature engineering notebooks
-* Dataset exploration workflows
-* Improving reproducibility in projects
+*Proof that I occasionally turn caffeine into commits.*
 
 ---
 
-# ☕ Fun Corner
+# ☕ Developer Status
 
-Coffee level: ☕☕☕
-
-Debugging mantra:
-
-> "If it runs, add tests."
-
-Mood:
-
-Curious. Caffeinated. Building models.
+```python
+developer = {
+    "name": "Arsh Sahay",
+    "current_project": "Code Mode Agent",
+    "learning": [
+        "Sandboxing",
+        "Scalable Architecture",
+        "Distributed Caching",
+        "Distributed Systems"
+    ],
+    "coffee_dependency": float("inf"),
+    "bugs_fixed": "Hopefully more than introduced",
+    "production_ready": "Define ready."
+}
+```
 
 ---
 
 # 🤝 Let's Connect
 
-I'm always open to collaboration, learning opportunities, and ML discussions.
+Always open to discussions about AI agents, backend engineering, system design, distributed systems, and questionable architectural decisions.
 
-🔗 LinkedIn
-https://www.linkedin.com/in/arshsahay
+🔗 [LinkedIn](https://www.linkedin.com/in/arshsahay)
 
-Feel free to reach out — I’d love to connect with fellow learners and builders 🚀
+Feel free to reach out. Worst case, we both learn something.
+
+---
+
+<p align="center">
+  <i>Building systems that scale. Debugging problems that shouldn't exist.</i>
+</p>
